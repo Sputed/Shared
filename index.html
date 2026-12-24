@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Share-D | Live Screenshare & Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <span>Share-D Live</span>
+      <span id="liveBadge" class="live-badge">Live</span>
+    </div>
+    <div id="statusText" class="status-text">
+      Ready to share screen
+    </div>
+  </header>
+
+  <main>
+    <!-- Left: Screenshare Video Player & Controls -->
+    <section class="stream-section">
+      <div class="video-wrapper">
+        <div id="standbyScreen" class="standby-overlay">
+          <h2>Stream is Offline</h2>
+          <p>Click <strong>Start Screenshare</strong> below to share a window, tab, or screen.</p>
+        </div>
+        <video id="screenVideo" autoplay playsinline controls></video>
+      </div>
+
+      <div class="controls">
+        <div class="btn-group">
+          <button id="startBtn" class="btn-primary">Start Screenshare</button>
+          <button id="stopBtn" class="btn-danger">Stop Sharing</button>
+          <button id="pipBtn" class="btn-secondary">Picture-in-Picture</button>
+        </div>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="audioToggle" checked />
+          Share system/tab audio
+        </label>
+      </div>
+    </section>
+
+    <!-- Right: BanterTalks Live Chat -->
+    <aside class="chat-section">
+      <div class="chat-header">Live Chat</div>
+      <script src="https://bantertalks.com"></script>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Share-D. All rights reserved. Site code licensed under MIT.</p>
+    <p>Live chat powered by BanterTalks (subject to BanterTalks Terms &amp; Privacy Policy).</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
